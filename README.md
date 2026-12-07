@@ -4,6 +4,8 @@ An intel tool for EVE Online. It reads the game's chat logs and turns intel chan
 
 **[Download the latest version](https://github.com/draca/minmatar-intel-releases/releases/latest)**: a single `.exe` for Windows 10 and 11, nothing to install. Windows SmartScreen may warn because the exe isn't signed: More info → Run anyway.
 
+![The intel map: Delve with hostile reports, kills, named pilots and your characters, and the details of a clicked system](images/map.png)
+
 ## What it does
 
 - **Chat monitor**: every message from your open channels, with a sound per channel and cooldowns.
